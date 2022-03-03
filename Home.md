@@ -22,3 +22,4 @@ Avalie os riscos
 Use o canvas para gerenciamento de projetos para resumir a demanda (não se preocupe se alguns itens não forem preenchidos)
 
 Entregar o endereço da Wiki (GitHub)
+![image](https://user-images.githubusercontent.com/84483063/156478380-16fd836a-7eec-46a2-afad-3a30eead3dfb.png)
