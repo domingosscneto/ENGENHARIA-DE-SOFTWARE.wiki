@@ -1,5 +1,5 @@
 Número do requisito | Descrição | Classificação | Dependências | Esforço | Relevância | Risco
-:-------- | :----- | :------ | :------ | :------ | :------ | :------ | :------
+:-------- | :----- | :------ | :------ | :------ | :------ | :------
 01 | c | d | e | f | g | h |
 02 | k | l | m | n | o | p |
 03 | c | d | e | f | g | h |
