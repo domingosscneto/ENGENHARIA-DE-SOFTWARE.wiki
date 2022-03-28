@@ -11,5 +11,5 @@ Número do requisito | Descrição | Classificação | Dependências | Esforço 
 09 | Usuário da like nos conteúdos que gostou e deslike no que não gostou | RF | 04 | Baixo | Media | Baixo |
 10 | Usuário cria de lista para conteúdos que deseja assistir ou conteúdos favoritos | RF | 04 | Baixo | Baixo | Baixo |
 11 | Pode continuar assistir de onde parou ou reassistir do começo | RF | 01 | Baixo | Médio| Baixo |
-11 | Diversos planos com diversos preços | RF | 01 | Baixo | Alta | Alto |
+12 | Diversos planos com diversos preços | RF | 01 | Baixo | Alta | Alto |
 
