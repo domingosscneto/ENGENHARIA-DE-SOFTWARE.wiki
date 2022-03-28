@@ -32,6 +32,6 @@ Número do requisito | Descrição | Classificação | Dependências | Esforço 
 07 | Sistema cria diretórios para o armazenamento de diferente estilos de filmes. | RF | 01 | Baixo | Alta| Baixo |
 08 | Sistema mostra lista de conteúdos que possuem a maior qualidade de imersão em 3D | RF | 06,07 | Baixo | Media | Baixo |
 09 | Usuário da like nos conteúdos que gostou e deslike no que não gostou | RF | 04 | Baixo | Media | Baixo |
-10 | Usuário cria de lista para conteúdos que deseja assistir ou conteúdos favoritos | RF | 04 | Baixo | Baixo | Baixo |
+10 | Usuário cria lista para conteúdos que deseja assistir ou conteúdos favoritos | RF | 04 | Baixo | Baixo | Baixo |
 11 | Usuário pode continuar assistindo de onde parou ou reassistir do começo | RF | 01 | Baixo | Médio| Baixo |
 12 | Sistema apresente diversos planos com diversos preços | RF | 01 | Baixo | Alta | Alto |
