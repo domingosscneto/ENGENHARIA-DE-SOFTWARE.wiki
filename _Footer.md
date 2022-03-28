@@ -4,7 +4,7 @@ Número do requisito | Descrição | Classificação | Dependências | Esforço 
 02 | Criação de um sistema de login | RF | 01 | Baixo | Alta | Baixo |
 03 | Ferramenta de busca a partir de nomes de celebridades, nomes de conteúdos ou tipos de conteúdos| RF | Nenhuma | Médio | Alta | Baixo |
 04 | Vários Perfis para mesma conta e conta compartilhada em diversos dispositivos | RF | 02 | Médio | Alta | Baixo |
-05 | Termos de privacidade e segurança | RF | Nenhuma | Alta | Alta | Alta |
+05 | Termos de privacidade e segurança | RF | Nenhuma | Médio | Alta | Baixo |
 06 | Interface e carregamento Velozes | RNF | 01 | Alto | Alta | Baixo |
 07 | Criação de diretórios para o armazenamento de diferente estilos de filmes. | RF | 01 | Baixo | Alta| Baixo |
 08 | Lista de conteúdos que possuem a maior qualidade de imersão em 3D | RF | 06,07 | Baixo | Media | Baixo |
