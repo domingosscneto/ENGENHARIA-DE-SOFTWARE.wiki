@@ -23,7 +23,7 @@ Ordene a tabela pela prioridade do requisito.
 
 Número do requisito | Descrição | Classificação | Dependências | Esforço | Relevância | Risco
 :--------: | :-----: | :------: | :------: | :------: | :------: | :------:
-01 | Softwares: Dolby Audio, Javascript, python e bdd Amazon AWS | RNF | Nenhuma | Médio | Alta | Baixo |
+01 | Sistema utiliza tais softwares para sua criação e armazenamento de dados: Dolby Audio, Javascript, python e bdd Amazon AWS | RNF | Nenhuma | Médio | Alta | Baixo |
 02 | Sistema somente pode ser utilizado através de uma autenticação do usuário | RF | 01 | Baixo | Alta | Baixo |
 03 | Usuário consegue realizar uma busca a partir de nomes de celebridades, nomes de conteúdos ou tipos de conteúdos| RF | Nenhuma | Médio | Alta | Baixo |
 04 | Usuário consegue criar e acessar diversos perfis em uma mesma conta e compartilha-la em diversos dispositivos | RF | 02 | Médio | Alta | Baixo |
