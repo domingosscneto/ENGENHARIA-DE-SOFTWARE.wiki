@@ -7,4 +7,6 @@
 ![4](https://user-images.githubusercontent.com/79592800/166308394-4cdb8b7b-7c00-427b-8cf0-1fd8a2919a43.png)
 ![5](https://user-images.githubusercontent.com/79592800/166308404-43a5e88b-f9a1-4940-b33f-70e16de0ceed.png)
 ![6](https://user-images.githubusercontent.com/79592800/166308416-b1bb7524-d282-4f21-a3be-7a9d5128c817.png)
+# Diagrama de sequência do caso de uso
+![5](https://user-images.githubusercontent.com/79592800/166316277-6cfda3fa-8e7e-451b-887a-71c130a1cc12.png)
 
